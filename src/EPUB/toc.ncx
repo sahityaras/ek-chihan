@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20250830211311" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>एक चिहान</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>एक</text>
+      </navLabel>
+      <content src="text/ek.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>दुई</text>
+      </navLabel>
+      <content src="text/dui.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>तिन</text>
+      </navLabel>
+      <content src="text/teen.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>चार</text>
+      </navLabel>
+      <content src="text/char.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>पाँच</text>
+      </navLabel>
+      <content src="text/panch.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>छ</text>
+      </navLabel>
+      <content src="text/cha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>सात</text>
+      </navLabel>
+      <content src="text/saat.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>आठ</text>
+      </navLabel>
+      <content src="text/aath.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>नौ</text>
+      </navLabel>
+      <content src="text/nau.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>दश</text>
+      </navLabel>
+      <content src="text/dash.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>एघार</text>
+      </navLabel>
+      <content src="text/eghara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>बार्‍ह</text>
+      </navLabel>
+      <content src="text/barha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>तेर्‍ह</text>
+      </navLabel>
+      <content src="text/terha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>चौध</text>
+      </navLabel>
+      <content src="text/chaudha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>पन्ध्र</text>
+      </navLabel>
+      <content src="text/pandhra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>सोर्‍ह</text>
+      </navLabel>
+      <content src="text/sorha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>सत्र</text>
+      </navLabel>
+      <content src="text/satra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>अठार</text>
+      </navLabel>
+      <content src="text/athara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_22">
+      <navLabel>
+        <text>उन्नाइस</text>
+      </navLabel>
+      <content src="text/unnais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_23">
+      <navLabel>
+        <text>बिस</text>
+      </navLabel>
+      <content src="text/bis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_24">
+      <navLabel>
+        <text>एक्काइस</text>
+      </navLabel>
+      <content src="text/ekkais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_25">
+      <navLabel>
+        <text>बाइस</text>
+      </navLabel>
+      <content src="text/bais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_26">
+      <navLabel>
+        <text>तेइस</text>
+      </navLabel>
+      <content src="text/tyais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_27">
+      <navLabel>
+        <text>चौबिस</text>
+      </navLabel>
+      <content src="text/chaubis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_28">
+      <navLabel>
+        <text>पच्चीस</text>
+      </navLabel>
+      <content src="text/pacchis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_29">
+      <navLabel>
+        <text>छब्बिस</text>
+      </navLabel>
+      <content src="text/chabbis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_30">
+      <navLabel>
+        <text>सत्ताइस</text>
+      </navLabel>
+      <content src="text/satyais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_31">
+      <navLabel>
+        <text>अट्ठाइस</text>
+      </navLabel>
+      <content src="text/athayais.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_32">
+      <navLabel>
+        <text>उनन्तिस</text>
+      </navLabel>
+      <content src="text/unnantis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_33">
+      <navLabel>
+        <text>तिस</text>
+      </navLabel>
+      <content src="text/tis.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_34">
+      <navLabel>
+        <text>एकतिस</text>
+      </navLabel>
+      <content src="text/ekatis.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
