@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
-    <meta property="dcterms:modified">2025-08-30T21:13:11Z</meta>
+    <meta property="dcterms:modified">2025-09-15T04:19:44Z</meta>
     <meta name="generator" content="Ebook-lib 0.19.0"/>
     <dc:identifier id="id">20250830211311</dc:identifier>
     <dc:title>एक चिहान</dc:title>
@@ -9,19 +9,17 @@
     <dc:creator id="creator">हृदय चन्द्र सिंह प्रधान</dc:creator>
     <dc:date>2025-08-30T21:13:11Z</dc:date>
     <dc:publisher>Sahityaras</dc:publisher>
-    <source_publisher></source_publisher>
-    <source_edition></source_edition>
-    <source_year></source_year>
-    <source_isbn></source_isbn>
-    <book_about>२०११ सालको काठमाडौँको पृष्ठभूमिमा लेखिएको हृदयचन्द्र सिंह प्रधानको "एक चिहान" ले सीमान्तकृत गरिब परिवारहरूले सामना गर्ने गम्भीर सामाजिक-आर्थिक चुनौतीहरूको मार्मिक र स्पष्ट चित्रण प्रस्तुत गर्दछ। कथा अष्ट नारान परिवारमा केन्द्रित छ, जसको जीवन गहिरो गरिबी, प्रणालीगत भेदभाव र व्यापक सामाजिक पीडाले परिभाषित गर्दछ।
-उपन्यासले अष्ट नारनको गरिब नेवारी परिवारको संघर्षलाई प्रदर्शन गर्दछ, जसको बिग्रँदै गएको स्वास्थ्यले परिवारको आर्थिक अनिश्चिततालाई तीव्र बनाउँछ। अष्ट नारनको रोग बढ्दै जाँदा, उनीहरूको बढ्दो निराशाले उनीहरूलाई कहिलेकाहीं आफ्नो व्यक्तिगत मर्यादा त्यागेर बाह्य सहयोग खोज्न बाध्य पार्छ।
-"एक चिहान" सामाजिक असमानताको शक्तिशाली आलोचकको रूपमा देखा पर्छ र कठिनाइको सामना गर्दा मानव भावनाको सहनशीलतालाई जोड दिन्छ। प्रधानको कथात्मक शिल्पकलाले व्यक्तिगत दुर्भाग्यहरूलाई व्यापक सामाजिक विषयहरूसँग एकीकृत गर्दछ, जसले गर्दा स्थापित असमानताहरू प्रकट हुन्छन्। उपन्यासको महत्व विचारलाई प्रेरित गर्ने र पाठकहरूलाई सामाजिक अन्यायलाई सम्बोधन गर्न र अझ समतामूलक विश्वव्यापी समाजको वकालत गर्न उत्प्रेरित गर्ने क्षमताबाट उत्पन्न हुन्छ।</book_about>
-    <book_genre>उपन्यास</book_genre>
-    <book_slug>ek-chihan</book_slug>
+    <meta name="source_publisher" content=""></meta>
+    <meta name="source_edition" content=""></meta>
+    <meta name="source_year" content=""></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="२०११ सालको काठमाडौँको पृष्ठभूमिमा लेखिएको हृदयचन्द्र सिंह प्रधानको &quot;एक चिहान&quot; ले सीमान्तकृत गरिब परिवारहरूले सामना गर्ने गम्भीर सामाजिक-आर्थिक चुनौतीहरूको मार्मिक र स्पष्ट चित्रण प्रस्तुत गर्दछ। कथा अष्ट नारान परिवारमा केन्द्रित छ, जसको जीवन गहिरो गरिबी, प्रणालीगत भेदभाव र व्यापक सामाजिक पीडाले परिभाषित गर्दछ।&#10;उपन्यासले अष्ट नारनको गरिब नेवारी परिवारको संघर्षलाई प्रदर्शन गर्दछ, जसको बिग्रँदै गएको स्वास्थ्यले परिवारको आर्थिक अनिश्चिततालाई तीव्र बनाउँछ। अष्ट नारनको रोग बढ्दै जाँदा, उनीहरूको बढ्दो निराशाले उनीहरूलाई कहिलेकाहीं आफ्नो व्यक्तिगत मर्यादा त्यागेर बाह्य सहयोग खोज्न बाध्य पार्छ।&#10;&quot;एक चिहान&quot; सामाजिक असमानताको शक्तिशाली आलोचकको रूपमा देखा पर्छ र कठिनाइको सामना गर्दा मानव भावनाको सहनशीलतालाई जोड दिन्छ। प्रधानको कथात्मक शिल्पकलाले व्यक्तिगत दुर्भाग्यहरूलाई व्यापक सामाजिक विषयहरूसँग एकीकृत गर्दछ, जसले गर्दा स्थापित असमानताहरू प्रकट हुन्छन्। उपन्यासको महत्व विचारलाई प्रेरित गर्ने र पाठकहरूलाई सामाजिक अन्यायलाई सम्बोधन गर्न र अझ समतामूलक विश्वव्यापी समाजको वकालत गर्न उत्प्रेरित गर्ने क्षमताबाट उत्पन्न हुन्छ।"></meta>
+    <meta name="book_genre" content="उपन्यास"></meta>
+    <meta name="book_slug" content="ek-chihan"></meta>
     <meta name="cover" content="cover-img"></meta>
   </metadata>
   <manifest>
-    <item href="../styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
     <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
     <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
     <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
